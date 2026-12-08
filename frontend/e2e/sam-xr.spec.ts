@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 test("search, lens, compare, map and responsive layouts", async ({ page }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { name: "Go beyond the obvious. ✳" }),
+    page.getByRole("heading", { name: /^Go beyond\s+the obvious\.$/ }),
   ).toBeVisible();
   expect(
     await page.evaluate(
