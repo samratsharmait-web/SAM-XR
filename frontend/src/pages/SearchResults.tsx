@@ -252,7 +252,7 @@ export default function SearchResults() {
                     </button>
                   </div>
                 </div>
-                {view === "map" ? (
+                {view === "map" && mode !== "images" ? (
                   <SearchMap query={q} branches={data.map} />
                 ) : mode === "images" ? (
                   <>
