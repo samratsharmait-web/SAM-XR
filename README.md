@@ -1,14 +1,18 @@
-# SAM-XR
 
-**Goal: a small independent private search engine for a college/resume project.**
+# SAM-XR — Search Engine and Research Workspace
 
-**Current milestone: inspection and branding rename only.** This version does not yet crawl or index webpages and has no custom ranking algorithm. Those features will be built incrementally. Keep `SEARCH_PROVIDER=mock` and `AI_PROVIDER=mock` while developing the independent engine; no external search or AI credentials are needed. The inherited Brave/OpenAI adapters are legacy functionality, not the planned SAM-XR search architecture.
+SAM-XR is a full-stack search and research platform exploring independent web search, database-backed indexing, information retrieval and AI-assisted research.
 
-See [the inspection and rename report](docs/MILESTONE-1.md) for the current architecture, feature inventory, security/privacy findings, exact file changes, and verification results. Some internal `nail` identifiers remain deliberately for database, session, deployment, and migration compatibility.
+Built with React, TypeScript, FastAPI, SQLAlchemy and MySQL, the project includes search interfaces, source comparison, research workspaces, search history and authentication.
 
-**A search engine interface and personal research workspace built with React, Vite, FastAPI, SQLAlchemy, and MySQL.**
+## Project Status
 
-SAM-XR is a search aggregation and intelligence layer. It does **not** own a global web index. Default search cards are deterministic, explicitly labeled demo fixtures. The default AI provider is a transparent template/excerpt renderer, not a language model. No paid keys are needed to run the application.
+Under active development. The project includes crawler and indexed-page search components. Demo providers are used by default, with optional external search and AI integrations.
+
+## Continuous Integration
+
+![CI Status](https://github.com/samratsharmait-web/SAM-XR/actions/workflows/ci.yml/badge.svg)
+
 
 ## Start here — Windows / VS Code
 
